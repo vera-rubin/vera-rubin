@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>196</b> fixes merged upstream &nbsp;·&nbsp; <b>153</b> projects</p>
+<p><b>197</b> fixes merged upstream &nbsp;·&nbsp; <b>154</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -210,6 +210,7 @@
 | **[fribidi](https://github.com/fribidi/fribidi)** | Reset isolates at paragraph boundaries in direction scan | <a href="https://github.com/fribidi/fribidi/pull/257"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Optimatika / ojAlgo](https://github.com/optimatika/ojAlgo)** | Fix binomial probabilities for large trial counts | <a href="https://github.com/optimatika/ojAlgo/pull/703"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[libical](https://github.com/libical/libical)** | icalcomponent.c - fix busy status of recurring events | <a href="https://github.com/libical/libical/pull/1459"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[OpenVAF / OpenVAF-Reloaded](https://github.com/OpenVAF/OpenVAF-Reloaded)** | Preserve inputs across nested function calls | <a href="https://github.com/OpenVAF/OpenVAF-Reloaded/pull/76"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 
 </div>
 
