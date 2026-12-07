@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>199</b> fixes merged upstream &nbsp;·&nbsp; <b>156</b> projects</p>
+<p><b>200</b> fixes merged upstream &nbsp;·&nbsp; <b>157</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -180,6 +180,7 @@
 | **[FormatJS](https://github.com/formatjs/formatjs)** | Keep fraction digits when selecting | <a href="https://github.com/formatjs/formatjs/pull/7619"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[hdl-modules](https://github.com/hdl-modules/hdl-modules)** | Fix read data stability in axi_lite_register_file | <a href="https://github.com/hdl-modules/hdl-modules/pull/232"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SALib](https://github.com/SALib/SALib)** | Fix PAWN interval selection at the maximum input value | <a href="https://github.com/SALib/SALib/pull/703"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[tslearn-team](https://github.com/tslearn-team/tslearn)** | Fix gamma-zero Soft-DTW matrix costs | <a href="https://github.com/tslearn-team/tslearn/pull/851"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[nodatime](https://github.com/nodatime/nodatime)** | Badíʿ PlusMonths for additions ending in month 19 | <a href="https://github.com/nodatime/nodatime/pull/1907"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[flintlib](https://github.com/flintlib/flint)** | Fix exponent aliasing in arb_pow | <a href="https://github.com/flintlib/flint/pull/2883"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Alembic](https://github.com/alembic/alembic)** | Fix topology inheritance for positions-only curve samples | <a href="https://github.com/alembic/alembic/pull/508"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
