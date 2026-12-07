@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>198</b> fixes merged upstream &nbsp;·&nbsp; <b>155</b> projects</p>
+<p><b>199</b> fixes merged upstream &nbsp;·&nbsp; <b>156</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -121,6 +121,7 @@
 | **[flame / blis](https://github.com/flame/blis)** | Ignore imaginary diagonal of C on input to herk/her2k | <a href="https://github.com/flame/blis/pull/964"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Zero ASIC / umi](https://github.com/zeroasiccorp/umi)** | Fix umi_fifoflex byte counter overflow when widening | <a href="https://github.com/zeroasiccorp/umi/pull/310"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[OpenMathLib / OpenBLAS](https://github.com/OpenMathLib/OpenBLAS)** | Fix the sine in the small-cosine branch of CROTG/ZROTG | <a href="https://github.com/OpenMathLib/OpenBLAS/pull/6282"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Pytroll / pyorbital](https://github.com/pytroll/pyorbital)** | Fix passes ending in the final minute of the search | <a href="https://github.com/pytroll/pyorbital/pull/255"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[KCL Programming Language](https://github.com/kcl-lang/kcl)** | Give exponentiation precedence over unary operators | <a href="https://github.com/kcl-lang/kcl/pull/2269"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[LocationTech / jts](https://github.com/locationtech/jts)** | Fix IsSimpleOp for empty MultiPoint elements | <a href="https://github.com/locationtech/jts/pull/1245"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[UVVM](https://github.com/UVVM/UVVM)** | Fixed AWREADY dependency in axi_write | <a href="https://github.com/UVVM/UVVM/pull/308"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
