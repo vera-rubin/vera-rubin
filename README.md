@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>203</b> fixes merged upstream &nbsp;·&nbsp; <b>159</b> projects</p>
+<p><b>204</b> fixes merged upstream &nbsp;·&nbsp; <b>159</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -43,6 +43,7 @@
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix signed int64 class labels in classifier lookup | <a href="https://github.com/onnx/sklearn-onnx/pull/1295"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / ComputeLibrary](https://github.com/ARM-software/ComputeLibrary)** | Correct padding for NCHW quantized AVG pooling | <a href="https://github.com/ARM-software/ComputeLibrary/pull/1319"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / astc-encoder](https://github.com/ARM-software/astc-encoder)** | Fix HDR decompression example in README | <a href="https://github.com/ARM-software/astc-encoder/pull/677"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Arm Software / CMSIS-NN](https://github.com/ARM-software/CMSIS-NN)** | Fix LSTM cell product saturation before accumulation | <a href="https://github.com/ARM-software/CMSIS-NN/pull/277"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / CMSIS-NN](https://github.com/ARM-software/CMSIS-NN)** | Fix arm_softmax_s16 normalization and output saturation | <a href="https://github.com/ARM-software/CMSIS-NN/pull/249"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / histogram](https://github.com/boostorg/histogram)** | Unsigned integer axis maps values below start to overflow | <a href="https://github.com/boostorg/histogram/pull/447"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / url](https://github.com/boostorg/url)** | Preserve plus signs in params_ref::set | <a href="https://github.com/boostorg/url/pull/1012"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
