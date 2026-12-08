@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>205</b> fixes merged upstream &nbsp;·&nbsp; <b>160</b> projects</p>
+<p><b>206</b> fixes merged upstream &nbsp;·&nbsp; <b>161</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -199,6 +199,7 @@
 | **[JGraphT](https://github.com/jgrapht/jgrapht)** | Preserve sidetrack rest heaps in Eppstein shortest paths | <a href="https://github.com/jgrapht/jgrapht/pull/1399"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[networkit](https://github.com/networkit/networkit)** | Preserve edge weights in minimum spanning forests | <a href="https://github.com/networkit/networkit/pull/1543"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[LIBXSMM](https://github.com/libxsmm/libxsmm)** | Fix empty rows in packed CSR kernels with beta=0 | <a href="https://github.com/libxsmm/libxsmm/pull/1111"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[pocl developers](https://github.com/pocl/pocl)** | Fix premature overflow in double exp | <a href="https://github.com/pocl/pocl/pull/2464"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[ron-rs](https://github.com/ron-rs/ron)** | Fix compact ranges with unwrapped newtype bounds | <a href="https://github.com/ron-rs/ron/pull/627"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[libexif Project](https://github.com/libexif/libexif)** | Share one range check and size multiply helper between the loaders | <a href="https://github.com/libexif/libexif/pull/278"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[spglib](https://github.com/spglib/spglib)** | Correct Cartesian standardization of magnetic datasets | <a href="https://github.com/spglib/spglib/pull/642"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
