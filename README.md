@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>208</b> fixes merged upstream &nbsp;·&nbsp; <b>163</b> projects</p>
+<p><b>210</b> fixes merged upstream &nbsp;·&nbsp; <b>163</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -73,8 +73,10 @@
 | **[FEniCS Project / basix](https://github.com/FEniCS/basix)** | Fix interpolation for reordered Lagrange elements | <a href="https://github.com/FEniCS/basix/pull/1088"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Sandia National Laboratories / seacas](https://github.com/sandialabs/seacas)** | Fix TRI4 shell face node lists | <a href="https://github.com/sandialabs/seacas/pull/955"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Buf / protobuf-es](https://github.com/bufbuild/protobuf-es)** | Emit the first name for aliased enum values in JSON | <a href="https://github.com/bufbuild/protobuf-es/pull/1570"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[COIN-OR Foundation / Cbc](https://github.com/coin-or/Cbc)** | Fix Cbc_savedSolutionObj returning negated cost when maximizing | <a href="https://github.com/coin-or/Cbc/pull/866"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[COIN-OR Foundation / Cbc](https://github.com/coin-or/Cbc)** | Return NULL from Cbc_bestSolution for infeasible LPs | <a href="https://github.com/coin-or/Cbc/pull/819"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[COIN-OR Foundation / Cbc](https://github.com/coin-or/Cbc)** | Let parameters set by name override the typed defaults | <a href="https://github.com/coin-or/Cbc/pull/812"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[COIN-OR Foundation / Clp](https://github.com/coin-or/Clp)** | Require feasibility before accepting a small barrier gap | <a href="https://github.com/coin-or/Clp/pull/368"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[COIN-OR Foundation / Clp](https://github.com/coin-or/Clp)** | Fix unbounded ray construction in dual simplex | <a href="https://github.com/coin-or/Clp/pull/370"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[COIN-OR Foundation / Clp](https://github.com/coin-or/Clp)** | Preserve objective constants in writeLp | <a href="https://github.com/coin-or/Clp/pull/371"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Abseil / abseil-cpp](https://github.com/abseil/abseil-cpp)** | Honor zero padding in slow scientific conversions | <a href="https://github.com/abseil/abseil-cpp/pull/2195"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
