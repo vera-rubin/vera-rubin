@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>212</b> fixes merged upstream &nbsp;·&nbsp; <b>165</b> projects</p>
+<p><b>213</b> fixes merged upstream &nbsp;·&nbsp; <b>165</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -21,6 +21,7 @@
 | **[Apache Software Foundation / sedona](https://github.com/apache/sedona)** | Fix ST_RemoveRepeatedPoints tolerance for MultiPoints | <a href="https://github.com/apache/sedona/pull/3591"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / sedona](https://github.com/apache/sedona)** | Stop envelope polygons from sharing their closing coordinate | <a href="https://github.com/apache/sedona/pull/3593"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / sedona](https://github.com/apache/sedona)** | Interpolate ST_AddMeasure using cumulative lengths | <a href="https://github.com/apache/sedona/pull/3465"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Apache Software Foundation / arrow-go](https://github.com/apache/arrow-go)** | Preserve precision when scaling float64 to decimals | <a href="https://github.com/apache/arrow-go/pull/1663"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / arrow-go](https://github.com/apache/arrow-go)** | Truncate decimal-to-integer casts toward zero | <a href="https://github.com/apache/arrow-go/pull/1655"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / arrow-go](https://github.com/apache/arrow-go)** | Promote dictionary decimal inputs before dispatch | <a href="https://github.com/apache/arrow-go/pull/1662"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / arrow-nanoarrow](https://github.com/apache/arrow-nanoarrow)** | Preserve half-float subnormal values | <a href="https://github.com/apache/arrow-nanoarrow/pull/962"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
