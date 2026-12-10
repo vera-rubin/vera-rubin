@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>214</b> fixes merged upstream &nbsp;·&nbsp; <b>166</b> projects</p>
+<p><b>215</b> fixes merged upstream &nbsp;·&nbsp; <b>166</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -72,6 +72,7 @@
 | **[FEniCS Project / basix](https://github.com/FEniCS/basix)** | Fix discontinuous Bernstein Lagrange elements | <a href="https://github.com/FEniCS/basix/pull/1144"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[FEniCS Project / ufl](https://github.com/FEniCS/ufl)** | Fix form part extraction for conditionals | <a href="https://github.com/FEniCS/ufl/pull/541"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[FEniCS Project / basix](https://github.com/FEniCS/basix)** | Fix interpolation for reordered Lagrange elements | <a href="https://github.com/FEniCS/basix/pull/1088"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Sandia National Laboratories / seacas](https://github.com/sandialabs/seacas)** | Fix changing the sole ID property in ex_put_prop | <a href="https://github.com/sandialabs/seacas/pull/1007"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Sandia National Laboratories / seacas](https://github.com/sandialabs/seacas)** | Fix TRI4 shell face node lists | <a href="https://github.com/sandialabs/seacas/pull/955"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Buf / protobuf-es](https://github.com/bufbuild/protobuf-es)** | Emit the first name for aliased enum values in JSON | <a href="https://github.com/bufbuild/protobuf-es/pull/1570"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[COIN-OR Foundation / Cbc](https://github.com/coin-or/Cbc)** | Fix Cbc_savedSolutionObj returning negated cost when maximizing | <a href="https://github.com/coin-or/Cbc/pull/866"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
