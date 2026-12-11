@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>215</b> fixes merged upstream &nbsp;·&nbsp; <b>166</b> projects</p>
+<p><b>216</b> fixes merged upstream &nbsp;·&nbsp; <b>167</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -221,6 +221,7 @@
 | **[iCal4j](https://github.com/ical4j/ical4j)** | Exclude zoned recurrences matching a UTC EXDATE | <a href="https://github.com/ical4j/ical4j/pull/947"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[graphology](https://github.com/graphology/graphology)** | Fixing neighborhood index bounds | <a href="https://github.com/graphology/graphology/pull/558"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[ParmEd](https://github.com/ParmEd/ParmEd)** | Preserve explicit exclusions during GROMACS molecule assembly | <a href="https://github.com/ParmEd/ParmEd/pull/1441"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[arbor-sim](https://github.com/arbor-sim/arbor)** | Cnexp uses a Pade step, not exponential Euler | <a href="https://github.com/arbor-sim/arbor/pull/2574"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[TagLib](https://github.com/taglib/taglib)** | ByteVector, List: Check indices if the standard library does | <a href="https://github.com/taglib/taglib/pull/1467"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[TagLib](https://github.com/taglib/taglib)** | Return excess values from setProperties | <a href="https://github.com/taglib/taglib/pull/1464"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Formula.js](https://github.com/formulajs/formulajs)** | Fix NPV handling of non-numeric values | <a href="https://github.com/formulajs/formulajs/pull/254"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
