@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>220</b> fixes merged upstream &nbsp;·&nbsp; <b>168</b> projects</p>
+<p><b>221</b> fixes merged upstream &nbsp;·&nbsp; <b>168</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -158,6 +158,7 @@
 | **[NEURON Simulator / nrn](https://github.com/neuronsimulator/nrn)** | Do not bin data outside [low, high) | <a href="https://github.com/neuronsimulator/nrn/pull/3998"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NEURON Simulator / nrn](https://github.com/neuronsimulator/nrn)** | Explain when IClamp current is on | <a href="https://github.com/neuronsimulator/nrn/pull/4000"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NEURON Simulator / nrn](https://github.com/neuronsimulator/nrn)** | Regenerate the geometry example output | <a href="https://github.com/neuronsimulator/nrn/pull/3999"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Diffblue / cbmc](https://github.com/diffblue/cbmc)** | Fix signed left-shift overflow checks in C17 and C23 | <a href="https://github.com/diffblue/cbmc/pull/9676"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Diffblue / cbmc](https://github.com/diffblue/cbmc)** | C front-end: fix unnamed bit-field alignment on x86-64 Linux | <a href="https://github.com/diffblue/cbmc/pull/9216"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[foliojs / fontkit](https://github.com/foliojs/fontkit)** | Fix extra quadratic segments at off-curve contour starts | <a href="https://github.com/foliojs/fontkit/pull/401"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[JuliaNLSolvers / Optim.jl](https://github.com/JuliaNLSolvers/Optim.jl)** | Return results after SAMIN convergence | <a href="https://github.com/JuliaNLSolvers/Optim.jl/pull/1292"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
