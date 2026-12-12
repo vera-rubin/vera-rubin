@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>218</b> fixes merged upstream &nbsp;·&nbsp; <b>167</b> projects</p>
+<p><b>219</b> fixes merged upstream &nbsp;·&nbsp; <b>168</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -228,6 +228,7 @@
 | **[TagLib](https://github.com/taglib/taglib)** | Return excess values from setProperties | <a href="https://github.com/taglib/taglib/pull/1464"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Formula.js](https://github.com/formulajs/formulajs)** | Fix NPV handling of non-numeric values | <a href="https://github.com/formulajs/formulajs/pull/254"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[fribidi](https://github.com/fribidi/fribidi)** | Reset isolates at paragraph boundaries in direction scan | <a href="https://github.com/fribidi/fribidi/pull/257"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[JuliaTime / TimeZones.jl](https://github.com/JuliaTime/TimeZones.jl)** | Use POSIX TZ footers to extend slim TZif transitions | <a href="https://github.com/JuliaTime/TimeZones.jl/pull/513"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Optimatika / ojAlgo](https://github.com/optimatika/ojAlgo)** | Fix binomial probabilities for large trial counts | <a href="https://github.com/optimatika/ojAlgo/pull/703"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Chemfiles](https://github.com/chemfiles/chemfiles)** | Fix triclinic cell vector order in extended XYZ output | <a href="https://github.com/chemfiles/chemfiles/pull/561"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[libical](https://github.com/libical/libical)** | icalcomponent.c - fix busy status of recurring events | <a href="https://github.com/libical/libical/pull/1459"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
