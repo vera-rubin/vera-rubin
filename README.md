@@ -2,11 +2,11 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>233</b> fixes merged upstream &nbsp;·&nbsp; <b>171</b> projects</p>
+<p><b>234</b> fixes merged upstream &nbsp;·&nbsp; <b>172</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
-<p>Microsoft &nbsp;·&nbsp; NVIDIA Corporation &nbsp;·&nbsp; Apache Software Foundation &nbsp;·&nbsp; Alibaba &nbsp;·&nbsp; Intel® Corporation &nbsp;·&nbsp; Swift Programming Language</p>
+<p>Microsoft &nbsp;·&nbsp; Google &nbsp;·&nbsp; NVIDIA Corporation &nbsp;·&nbsp; Apache Software Foundation &nbsp;·&nbsp; Alibaba &nbsp;·&nbsp; Intel® Corporation</p>
 
 </div>
 
@@ -16,6 +16,7 @@
 |:---|:---|:---:|
 | **[Microsoft / DirectXMath](https://github.com/microsoft/DirectXMath)** | Fix rounding in SSE byte stores | <a href="https://github.com/microsoft/DirectXMath/pull/357"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Microsoft / DirectXMath](https://github.com/microsoft/DirectXMath)** | Fix strict aliasing in SSE packed vector stores | <a href="https://github.com/microsoft/DirectXMath/pull/356"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Google / XNNPACK](https://github.com/google/XNNPACK)** | Fall back to a LUT for QS8/QU8 LeakyReLU scales outside the vlrelu range | <a href="https://github.com/google/XNNPACK/pull/12111"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NVIDIA Corporation / stdexec](https://github.com/NVIDIA/stdexec)** | Allow potentially throwing value copies in thread pool bulk | <a href="https://github.com/NVIDIA/stdexec/pull/2468"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / sedona](https://github.com/apache/sedona)** | Stop 3D ST_Expand polygons from sharing their closing coordinate | <a href="https://github.com/apache/sedona/pull/3629"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Apache Software Foundation / sedona](https://github.com/apache/sedona)** | Fix ST_RemoveRepeatedPoints tolerance for MultiPoints | <a href="https://github.com/apache/sedona/pull/3591"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
