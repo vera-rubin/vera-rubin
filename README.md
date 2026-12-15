@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>232</b> fixes merged upstream &nbsp;·&nbsp; <b>171</b> projects</p>
+<p><b>233</b> fixes merged upstream &nbsp;·&nbsp; <b>171</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -89,6 +89,7 @@
 | **[FasterXML, LLC / jackson-core](https://github.com/FasterXML/jackson-core)** | Fix deferred double value after float access (fix #1813) | <a href="https://github.com/FasterXML/jackson-core/pull/1779"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[limbo018 / DREAMPlace](https://github.com/limbo018/DREAMPlace)** | Consume multiline DEF ROW statements | <a href="https://github.com/limbo018/DREAMPlace/pull/245"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Flatiron Institute / finufft](https://github.com/flatironinstitute/finufft)** | Handle empty source sets | <a href="https://github.com/flatironinstitute/finufft/pull/936"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Read virtual interface handles through nested class properties | <a href="https://github.com/steveicarus/iverilog/pull/2047"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Access virtual interface members through arrays of handles in a class | <a href="https://github.com/steveicarus/iverilog/pull/2046"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Access virtual interface members through nested class properties | <a href="https://github.com/steveicarus/iverilog/pull/2045"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Add event controls and waits on virtual interface members (part 2) | <a href="https://github.com/steveicarus/iverilog/pull/1891"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
