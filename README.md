@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>229</b> fixes merged upstream &nbsp;·&nbsp; <b>171</b> projects</p>
+<p><b>230</b> fixes merged upstream &nbsp;·&nbsp; <b>171</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -118,6 +118,7 @@
 | **[MFEM](https://github.com/mfem/mfem)** | Read VTU element attributes by cell data array name | <a href="https://github.com/mfem/mfem/pull/5624"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Unitary Foundation / mitiq](https://github.com/unitaryfoundation/mitiq)** | Forward Gaussian widths in execute_with_cdr | <a href="https://github.com/unitaryfoundation/mitiq/pull/3165"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NIPY developers / nibabel](https://github.com/nipy/nibabel)** | Apply scaling intercept to both complex components | <a href="https://github.com/nipy/nibabel/pull/1575"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[gem5](https://github.com/gem5/gem5)** | Fix half-precision Zfa min/max decoding | <a href="https://github.com/gem5/gem5/pull/3782"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[gem5](https://github.com/gem5/gem5)** | NaN-box finite fminm.s and fmaxm.s results | <a href="https://github.com/gem5/gem5/pull/3605"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CESNET / libyang](https://github.com/CESNET/libyang)** | Plugins types REFACTOR build strings with ly_append_str | <a href="https://github.com/CESNET/libyang/pull/2591"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[dfki-ric / pytransform3d](https://github.com/dfki-ric/pytransform3d)** | Fix overlapping branches in batch quaternion conversion | <a href="https://github.com/dfki-ric/pytransform3d/pull/400"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
