@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>239</b> fixes merged upstream &nbsp;·&nbsp; <b>173</b> projects</p>
+<p><b>240</b> fixes merged upstream &nbsp;·&nbsp; <b>173</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -43,6 +43,7 @@
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix ColumnTransformer conversion with boolean column masks | <a href="https://github.com/onnx/sklearn-onnx/pull/1293"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix OrdinalEncoder infrequent category mappings for multicolumn inputs | <a href="https://github.com/onnx/sklearn-onnx/pull/1294"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix signed int64 class labels in classifier lookup | <a href="https://github.com/onnx/sklearn-onnx/pull/1295"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Arm Software / ComputeLibrary](https://github.com/ARM-software/ComputeLibrary)** | Preserve precision in NCHW quantized average pooling | <a href="https://github.com/ARM-software/ComputeLibrary/pull/1320"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / ComputeLibrary](https://github.com/ARM-software/ComputeLibrary)** | Correct padding for NCHW quantized AVG pooling | <a href="https://github.com/ARM-software/ComputeLibrary/pull/1319"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / astc-encoder](https://github.com/ARM-software/astc-encoder)** | Fix HDR decompression example in README | <a href="https://github.com/ARM-software/astc-encoder/pull/677"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Arm Software / CMSIS-NN](https://github.com/ARM-software/CMSIS-NN)** | Fix LSTM cell product saturation before accumulation | <a href="https://github.com/ARM-software/CMSIS-NN/pull/277"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
