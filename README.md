@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>240</b> fixes merged upstream &nbsp;·&nbsp; <b>173</b> projects</p>
+<p><b>242</b> fixes merged upstream &nbsp;·&nbsp; <b>173</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -64,6 +64,8 @@
 | **[OpenXLA / stablehlo](https://github.com/openxla/stablehlo)** | Fix uniform_dequantize lowering for non-f32 expressed types | <a href="https://github.com/openxla/stablehlo/pull/3041"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Fortran Programming Language / stdlib](https://github.com/fortran-lang/stdlib)** | Handle repeated conjugate eigenvector pairs in eig | <a href="https://github.com/fortran-lang/stdlib/pull/1219"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[llnl / sundials](https://github.com/llnl/sundials)** | Scale all band matrix entries in SUNMatScaleAdd | <a href="https://github.com/llnl/sundials/pull/1056"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[llnl / conduit](https://github.com/llnl/conduit)** | Preserve empty object and list roles in YAML | <a href="https://github.com/llnl/conduit/pull/1754"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[llnl / conduit](https://github.com/llnl/conduit)** | Fix uint64 inference in JSON and YAML parsing | <a href="https://github.com/llnl/conduit/pull/1752"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[llnl / conduit](https://github.com/llnl/conduit)** | Fix float64 precision in text serialization | <a href="https://github.com/llnl/conduit/pull/1753"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[llnl / units](https://github.com/llnl/units)** | Fix leading multipliers in unit-string addition | <a href="https://github.com/llnl/units/pull/476"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[RISC-V Software / riscv-tests](https://github.com/riscv-software-src/riscv-tests)** | Strengthen D load/store tests against omitted FSW | <a href="https://github.com/riscv-software-src/riscv-tests/pull/678"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
