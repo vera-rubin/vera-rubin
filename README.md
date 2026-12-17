@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>242</b> fixes merged upstream &nbsp;·&nbsp; <b>173</b> projects</p>
+<p><b>243</b> fixes merged upstream &nbsp;·&nbsp; <b>174</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -127,6 +127,7 @@
 | **[Unit8 SA / darts](https://github.com/unit8co/darts)** | Fix backtest ignoring val_length when generating forecasts | <a href="https://github.com/unit8co/darts/pull/3264"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[MFEM](https://github.com/mfem/mfem)** | Fix ND DOF orientation in element-local L2 projection | <a href="https://github.com/mfem/mfem/pull/5683"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[MFEM](https://github.com/mfem/mfem)** | Read VTU element attributes by cell data array name | <a href="https://github.com/mfem/mfem/pull/5624"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[GDSFactory](https://github.com/gdsfactory/gdsfactory)** | Preserve array element indices in netlists | <a href="https://github.com/gdsfactory/gdsfactory/pull/4902"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Unitary Foundation / mitiq](https://github.com/unitaryfoundation/mitiq)** | Forward Gaussian widths in execute_with_cdr | <a href="https://github.com/unitaryfoundation/mitiq/pull/3165"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NIPY developers / nibabel](https://github.com/nipy/nibabel)** | Apply scaling intercept to both complex components | <a href="https://github.com/nipy/nibabel/pull/1575"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[gem5](https://github.com/gem5/gem5)** | Fix half-precision Zfa min/max decoding | <a href="https://github.com/gem5/gem5/pull/3782"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
