@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>246</b> fixes merged upstream &nbsp;·&nbsp; <b>177</b> projects</p>
+<p><b>247</b> fixes merged upstream &nbsp;·&nbsp; <b>178</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -161,6 +161,7 @@
 | **[ml.js / matrix](https://github.com/mljs/matrix)** | Use absolute values for max norm | <a href="https://github.com/mljs/matrix/pull/223"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SciTools / cf-units](https://github.com/SciTools/cf-units)** | Fix calendar origin equality and identity conversion copies | <a href="https://github.com/SciTools/cf-units/pull/694"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[libigl dev team](https://github.com/libigl/libigl)** | Fix readPLY coordinate order for reordered vertex properties | <a href="https://github.com/libigl/libigl/pull/2570"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Cloud Custodian / cel-python](https://github.com/cloud-custodian/cel-python)** | Fix JSON encoding of large integers | <a href="https://github.com/cloud-custodian/cel-python/pull/196"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[igraph development team](https://github.com/igraph/igraph)** | Avoid double-counting parallel edges in bipartite matching | <a href="https://github.com/igraph/igraph/pull/3070"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CasADi](https://github.com/casadi/casadi)** | Fix copysign derivatives for negative magnitude inputs | <a href="https://github.com/casadi/casadi/pull/4440"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Intel Python / mkl_fft](https://github.com/IntelPython/mkl_fft)** | Match SciPy rfft2 positional argument order | <a href="https://github.com/IntelPython/mkl_fft/pull/419"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
