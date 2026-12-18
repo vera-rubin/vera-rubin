@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>243</b> fixes merged upstream &nbsp;·&nbsp; <b>174</b> projects</p>
+<p><b>244</b> fixes merged upstream &nbsp;·&nbsp; <b>175</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -115,6 +115,7 @@
 | **[NSF Unidata / cftime](https://github.com/Unidata/cftime)** | Fix millisecond rounding carry in isoformat | <a href="https://github.com/Unidata/cftime/pull/428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Scikit-HEP Project / awkward](https://github.com/scikit-hep/awkward)** | Preserve argmin and argmax positions after missing lists | <a href="https://github.com/scikit-hep/awkward/pull/4428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Scikit-HEP Project / iminuit](https://github.com/scikit-hep/iminuit)** | Fix the probability for cl=2 in the minos and mncontour docstrings | <a href="https://github.com/scikit-hep/iminuit/pull/1248"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[BioJulia / BioSequences.jl](https://github.com/BioJulia/BioSequences.jl)** | Preserve surrounding symbols when copying strings | <a href="https://github.com/BioJulia/BioSequences.jl/pull/358"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SLAC Lab / surf](https://github.com/slaclab/surf)** | Fix AxiResize partial-strobe write bursts | <a href="https://github.com/slaclab/surf/pull/1558"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SLAC Lab / surf](https://github.com/slaclab/surf)** | Fix FifoMux read slice reset for synchronous FIFOs | <a href="https://github.com/slaclab/surf/pull/1557"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SLAC Lab / surf](https://github.com/slaclab/surf)** | Fix AxiStreamBytePacker empty TLAST handling | <a href="https://github.com/slaclab/surf/pull/1555"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
