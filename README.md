@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>244</b> fixes merged upstream &nbsp;·&nbsp; <b>175</b> projects</p>
+<p><b>245</b> fixes merged upstream &nbsp;·&nbsp; <b>176</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -50,6 +50,7 @@
 | **[Arm Software / CMSIS-NN](https://github.com/ARM-software/CMSIS-NN)** | Fix arm_softmax_s16 normalization and output saturation | <a href="https://github.com/ARM-software/CMSIS-NN/pull/249"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / histogram](https://github.com/boostorg/histogram)** | Unsigned integer axis maps values below start to overflow | <a href="https://github.com/boostorg/histogram/pull/447"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / url](https://github.com/boostorg/url)** | Preserve plus signs in params_ref::set | <a href="https://github.com/boostorg/url/pull/1012"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Boost.org / interval](https://github.com/boostorg/interval)** | Avoid overflow in median for bounds near the largest value | <a href="https://github.com/boostorg/interval/pull/81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CHIPS Alliance / rocket-chip](https://github.com/chipsalliance/rocket-chip)** | Fix early-out for arbitrary divUnroll | <a href="https://github.com/chipsalliance/rocket-chip/pull/3839"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SciML / OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl)** | Fix endpoint saving after reinit! with numeric saveat | <a href="https://github.com/SciML/OrdinaryDiffEq.jl/pull/4884"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CHIPS Alliance / sv-tests](https://github.com/chipsalliance/sv-tests)** | Fix unary operator simulation test metadata | <a href="https://github.com/chipsalliance/sv-tests/pull/9228"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
