@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>248</b> fixes merged upstream &nbsp;·&nbsp; <b>179</b> projects</p>
+<p><b>249</b> fixes merged upstream &nbsp;·&nbsp; <b>179</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -209,6 +209,7 @@
 | **[hyperrealm / libconfig](https://github.com/hyperrealm/libconfig)** | Use checked size arithmetic for internal container growth | <a href="https://github.com/hyperrealm/libconfig/pull/305"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[unicode-rs / unicode-segmentation](https://github.com/unicode-rs/unicode-segmentation)** | Reset pending requests when moving GraphemeCursor | <a href="https://github.com/unicode-rs/unicode-segmentation/pull/186"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[libsndfile](https://github.com/libsndfile/libsndfile)** | Exclude alignment byte from audio length | <a href="https://github.com/libsndfile/libsndfile/pull/1180"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Ginkgo Project](https://github.com/ginkgo-project/ginkgo)** | Fix unit diagonal in triangular solver transpose | <a href="https://github.com/ginkgo-project/ginkgo/pull/2218"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Ginkgo Project](https://github.com/ginkgo-project/ginkgo)** | Fix SparsityCsr transpose value | <a href="https://github.com/ginkgo-project/ginkgo/pull/2124"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SanDisk Open Source / pyvcd](https://github.com/SanDisk-Open-Source/pyvcd)** | Format realtime variables as real values | <a href="https://github.com/SanDisk-Open-Source/pyvcd/pull/45"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SanDisk Open Source / pyvcd](https://github.com/SanDisk-Open-Source/pyvcd)** | Use total width for compound vector aliases | <a href="https://github.com/SanDisk-Open-Source/pyvcd/pull/44"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
