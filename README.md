@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>251</b> fixes merged upstream &nbsp;·&nbsp; <b>180</b> projects</p>
+<p><b>252</b> fixes merged upstream &nbsp;·&nbsp; <b>180</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -39,6 +39,7 @@
 | **[WebAssembly / wabt](https://github.com/WebAssembly/wabt)** | Fix memory indices on SIMD splat and zero loads | <a href="https://github.com/WebAssembly/wabt/pull/2881"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Kotlin / kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime)** | Fix escaping in formatAsKotlinBuilderDsl | <a href="https://github.com/Kotlin/kotlinx-datetime/pull/664"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Keras](https://github.com/keras-team/keras)** | Fix batched vector right-hand sides in NumPy and JAX solve | <a href="https://github.com/keras-team/keras/pull/23932"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Open Neural Network Exchange / optimizer](https://github.com/onnx/optimizer)** | Fix diagonal weighting in replace_einsum_with_matmul | <a href="https://github.com/onnx/optimizer/pull/380"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Open Neural Network Exchange / optimizer](https://github.com/onnx/optimizer)** | Preserve indices shape when eliminating Shape/Gather | <a href="https://github.com/onnx/optimizer/pull/356"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix ColumnTransformer conversion with boolean column masks | <a href="https://github.com/onnx/sklearn-onnx/pull/1293"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Open Neural Network Exchange / sklearn-onnx](https://github.com/onnx/sklearn-onnx)** | Fix OrdinalEncoder infrequent category mappings for multicolumn inputs | <a href="https://github.com/onnx/sklearn-onnx/pull/1294"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
