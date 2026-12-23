@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>254</b> fixes merged upstream &nbsp;·&nbsp; <b>182</b> projects</p>
+<p><b>255</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -58,6 +58,7 @@
 | **[CHIPS Alliance / sv-tests](https://github.com/chipsalliance/sv-tests)** | Fix unary operator simulation test metadata | <a href="https://github.com/chipsalliance/sv-tests/pull/9228"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[SciML / OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl)** | Fix endpoint saving after reinit! with numeric saveat | <a href="https://github.com/SciML/OrdinaryDiffEq.jl/pull/4884"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Cesium](https://github.com/CesiumGS/cesium)** | Fix Hermite interpolation of constant samples with derivatives | <a href="https://github.com/CesiumGS/cesium/pull/13934"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[OpenROAD Project](https://github.com/The-OpenROAD-Project/OpenROAD)** | Keep small block pins as sources after nodes are merged | <a href="https://github.com/The-OpenROAD-Project/OpenROAD/pull/12957"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[dmlc / xgboost](https://github.com/dmlc/xgboost)** | Fix stale interaction constraints in exact training | <a href="https://github.com/dmlc/xgboost/pull/12883"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[dmlc / xgboost](https://github.com/dmlc/xgboost)** | Fix exact interaction constraints with fewer rows than features | <a href="https://github.com/dmlc/xgboost/pull/12716"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[enjoy-digital / litesata](https://github.com/enjoy-digital/litesata)** | Preserve bus data through Mem2Sector conversion | <a href="https://github.com/enjoy-digital/litesata/pull/42"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
