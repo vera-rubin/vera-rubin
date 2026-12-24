@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>255</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
+<p><b>256</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -138,6 +138,7 @@
 | **[GDSFactory](https://github.com/gdsfactory/gdsfactory)** | Preserve array element indices in netlists | <a href="https://github.com/gdsfactory/gdsfactory/pull/4902"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Unitary Foundation / mitiq](https://github.com/unitaryfoundation/mitiq)** | Forward Gaussian widths in execute_with_cdr | <a href="https://github.com/unitaryfoundation/mitiq/pull/3165"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[NIPY developers / nibabel](https://github.com/nipy/nibabel)** | Apply scaling intercept to both complex components | <a href="https://github.com/nipy/nibabel/pull/1575"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[gem5](https://github.com/gem5/gem5)** | Truncate fcvtmod.w.d results to 32 bits | <a href="https://github.com/gem5/gem5/pull/3966"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[gem5](https://github.com/gem5/gem5)** | Fix half-precision Zfa min/max decoding | <a href="https://github.com/gem5/gem5/pull/3782"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[gem5](https://github.com/gem5/gem5)** | NaN-box finite fminm.s and fmaxm.s results | <a href="https://github.com/gem5/gem5/pull/3605"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[RDFlib](https://github.com/RDFLib/rdflib)** | Preserve timezone offset minutes in SPARQL TIMEZONE | <a href="https://github.com/RDFLib/rdflib/pull/3579"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
