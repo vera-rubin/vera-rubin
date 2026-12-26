@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>256</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
+<p><b>258</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -100,6 +100,8 @@
 | **[FasterXML, LLC / jackson-core](https://github.com/FasterXML/jackson-core)** | Fix deferred double value after float access (fix #1813) | <a href="https://github.com/FasterXML/jackson-core/pull/1779"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[limbo018 / DREAMPlace](https://github.com/limbo018/DREAMPlace)** | Consume multiline DEF ROW statements | <a href="https://github.com/limbo018/DREAMPlace/pull/245"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Flatiron Institute / finufft](https://github.com/flatironinstitute/finufft)** | Handle empty source sets | <a href="https://github.com/flatironinstitute/finufft/pull/936"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Fix aborts in invalid assignments to l-value concatenations | <a href="https://github.com/steveicarus/iverilog/pull/2136"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Reject patterns and concatenations without keys for associative arrays | <a href="https://github.com/steveicarus/iverilog/pull/2134"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Address review comments on associative arrays | <a href="https://github.com/steveicarus/iverilog/pull/2059"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Add associative arrays (IEEE 1800-2017 7.8) | <a href="https://github.com/steveicarus/iverilog/pull/2053"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[steveicarus / iverilog](https://github.com/steveicarus/iverilog)** | Fix element writes through nested class property l-values | <a href="https://github.com/steveicarus/iverilog/pull/2052"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
