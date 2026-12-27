@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>258</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
+<p><b>259</b> fixes merged upstream &nbsp;·&nbsp; <b>183</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -52,6 +52,7 @@
 | **[Boost.org / json](https://github.com/boostorg/json)** | Preserve decoded UTF-16 replacements across input splits | <a href="https://github.com/boostorg/json/pull/1230"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / histogram](https://github.com/boostorg/histogram)** | Unsigned integer axis maps values below start to overflow | <a href="https://github.com/boostorg/histogram/pull/447"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / url](https://github.com/boostorg/url)** | Preserve plus signs in params_ref::set | <a href="https://github.com/boostorg/url/pull/1012"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Boost.org / interval](https://github.com/boostorg/interval)** | Return +inf from nth_root for an infinite bound | <a href="https://github.com/boostorg/interval/pull/80"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / interval](https://github.com/boostorg/interval)** | Fix the lower bounds of the odd functions and acosh in rounded_transc_opp | <a href="https://github.com/boostorg/interval/pull/79"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Boost.org / interval](https://github.com/boostorg/interval)** | Avoid overflow in median for bounds near the largest value | <a href="https://github.com/boostorg/interval/pull/81"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CHIPS Alliance / rocket-chip](https://github.com/chipsalliance/rocket-chip)** | Fix early-out for arbitrary divUnroll | <a href="https://github.com/chipsalliance/rocket-chip/pull/3839"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
