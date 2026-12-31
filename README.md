@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>262</b> fixes merged upstream &nbsp;·&nbsp; <b>184</b> projects</p>
+<p><b>264</b> fixes merged upstream &nbsp;·&nbsp; <b>184</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -270,6 +270,8 @@
 | **[fribidi](https://github.com/fribidi/fribidi)** | Reset isolates at paragraph boundaries in direction scan | <a href="https://github.com/fribidi/fribidi/pull/257"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Optimatika / ojAlgo](https://github.com/optimatika/ojAlgo)** | Fix binomial probabilities for large trial counts | <a href="https://github.com/optimatika/ojAlgo/pull/703"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Chemfiles](https://github.com/chemfiles/chemfiles)** | Fix triclinic cell vector order in extended XYZ output | <a href="https://github.com/chemfiles/chemfiles/pull/561"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[APyTypes](https://github.com/apytypes/apytypes)** | Fix rounding when creating fixed-point values from integers | <a href="https://github.com/apytypes/apytypes/pull/1107"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[APyTypes](https://github.com/apytypes/apytypes)** | Fix subnormal values when widening array mantissas | <a href="https://github.com/apytypes/apytypes/pull/1087"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[APyTypes](https://github.com/apytypes/apytypes)** | Fix floating-point array casts with custom biases | <a href="https://github.com/apytypes/apytypes/pull/1086"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[APyTypes](https://github.com/apytypes/apytypes)** | Fix rounding to the smallest normal in floating-point array casts | <a href="https://github.com/apytypes/apytypes/pull/1102"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[APyTypes](https://github.com/apytypes/apytypes)** | Fix creation from large negative Python integers | <a href="https://github.com/apytypes/apytypes/pull/1096"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
