@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>264</b> fixes merged upstream &nbsp;·&nbsp; <b>184</b> projects</p>
+<p><b>265</b> fixes merged upstream &nbsp;·&nbsp; <b>185</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -146,6 +146,7 @@
 | **[gem5](https://github.com/gem5/gem5)** | Fix half-precision Zfa min/max decoding | <a href="https://github.com/gem5/gem5/pull/3782"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[gem5](https://github.com/gem5/gem5)** | NaN-box finite fminm.s and fmaxm.s results | <a href="https://github.com/gem5/gem5/pull/3605"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[RDFlib](https://github.com/RDFLib/rdflib)** | Preserve timezone offset minutes in SPARQL TIMEZONE | <a href="https://github.com/RDFLib/rdflib/pull/3579"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[antonblanchard / microwatt](https://github.com/antonblanchard/microwatt)** | Round to single precision for fcfidus too | <a href="https://github.com/antonblanchard/microwatt/pull/483"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CESNET / libyang](https://github.com/CESNET/libyang)** | Plugins types REFACTOR build strings with ly_append_str | <a href="https://github.com/CESNET/libyang/pull/2591"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[dfki-ric / pytransform3d](https://github.com/dfki-ric/pytransform3d)** | Fix overlapping branches in batch quaternion conversion | <a href="https://github.com/dfki-ric/pytransform3d/pull/400"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[RAI Open Source / spatialmath-python](https://github.com/rai-opensource/spatialmath-python)** | Preserve rotation quadrants in trlog2 | <a href="https://github.com/rai-opensource/spatialmath-python/pull/256"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
