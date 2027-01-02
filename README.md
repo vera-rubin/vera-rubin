@@ -2,7 +2,7 @@
 
 <h3>We find bugs in open-source hardware and software.</h3>
 
-<p><b>265</b> fixes merged upstream &nbsp;·&nbsp; <b>185</b> projects</p>
+<p><b>266</b> fixes merged upstream &nbsp;·&nbsp; <b>186</b> projects</p>
 
 <p>Credited reporter: <a href="https://github.com/lowRISC/opentitan/security/advisories/GHSA-4mcx-p9jh-39j9">OpenTitan security advisory GHSA-4mcx-p9jh-39j9</a></p>
 
@@ -117,6 +117,7 @@
 | **[FullCalendar / temporal-polyfill](https://github.com/fullcalendar/temporal-polyfill)** | Fix pre-epoch Instant rounding | <a href="https://github.com/fullcalendar/temporal-polyfill/pull/111"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[Verilator](https://github.com/verilator/verilator)** | Add case item extension coverage (#8720) | <a href="https://github.com/verilator/verilator/pull/8756"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[vstakhov / libucl](https://github.com/vstakhov/libucl)** | Check allocation size arithmetic | <a href="https://github.com/vstakhov/libucl/pull/435"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
+| **[Kokkos / mdspan](https://github.com/kokkos/mdspan)** | Fix empty layout span sizes with overflowing extent prefixes | <a href="https://github.com/kokkos/mdspan/pull/489"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[CommonMark / cmark](https://github.com/commonmark/cmark)** | Preserve whitespace in XML attributes | <a href="https://github.com/commonmark/cmark/pull/644"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[uxlfoundation / oneDPL](https://github.com/uxlfoundation/oneDPL)** | Fix search_n with a narrow count type | <a href="https://github.com/uxlfoundation/oneDPL/pull/2870"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
 | **[serde-rs / json](https://github.com/serde-rs/json)** | Preserve arbitrary precision in Number deserialization | <a href="https://github.com/serde-rs/json/pull/1355"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg" /><img src="assets/merged.svg" width="16" height="16" alt="merged" /></picture></a> |
